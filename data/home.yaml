@@ -27,19 +27,42 @@ about:
   title: Welcome to my bulletin board
   image: /images/profile.jpg
   paragraphs:
-    - At 21, Stephanie earned eleven scholarships worth $285,000 and turned that
-      success into a mission to help other students achieve the same. What began
-      as her sharing advice with a few peers has since grown into supporting
-      students in securing full-ride scholarships totaling $2,401,950. Her work
-      has been featured on <em>Global News</em>, <em>CBC News</em>, and in the
-      <em>Vancouver Sun</em> (April 14, 2026 issue), and she was nominated as a
-      Metro Vancouver Young Woman of Distinction for her impact.
-    - Stephanie has always loved storytelling. She published seven stories in
-      the Writers' Exchange storybooks and spent five years there as a teen
-      leader, teaching thousands of children to read. That passion grew into
-      writing articles about students who've overcome challenges and earned
-      scholarships, with her work featured in <em>The People's Voice
-      Article</em>.
+    - Stephanie Slen is a 2026 YWCA Young Woman of Distinction nominee. She
+      graduated high school in 2023 after winning 11 prestigious scholarships
+      worth $285,000 for her work supporting thousands of people in need across
+      Metro Vancouver. She turned that success into a mission to help other
+      students achieve the same. She now attends SFU on a $180,000 full-ride
+      scholarship, studying International Studies with a concentration in
+      Global Peace, Security and Governance.
+    - What began as her sharing advice with a few peers grew into <em>The
+      People's Voice Article</em>, which she founded to help low-income youth
+      secure full-ride scholarships now totaling $2,401,950. Stephanie has
+      always loved storytelling. She published seven stories in the Writers'
+      Exchange storybooks and spent five years there as a teen leader, teaching
+      thousands of children to read. Today she writes about students who have
+      overcome challenges and earned scholarships.
+    - Stephanie brings more than six years of experience at nonprofits across
+      Metro Vancouver, including Pathways to Education, The Writers' Exchange
+      and Fresh Roots. By 21 she had served as one of 12 directors on the
+      Britannia Community Centre Board of Management, where she helped oversee a
+      $7 million annual budget and the $25 million Britannia Renewal project.
+      Most recently she worked
+      as a contract Project Manager at Trout Lake Community Centre, where she
+      built a program from start to finish, and she completed the Google Project
+      Management Certificate. She plans to build a career in consulting, policy
+      and security.
+    - She has helped raise $20,000 for Fresh Roots at its Culinary Galas and
+      most recently fundraised live on the radio for The Writers' Exchange. Her
+      work has been featured on <em>Global News</em>, <em>CBC News</em> and
+      <em>CBC Kids News</em> (for Nurtured Youth Community, a youth organization
+      she founded and ran), in the <em>Vancouver Sun</em> (April 14, 2026 issue)
+      for the YWCA Women of Distinction Awards, and in the Pathways to Education
+      newsletter for her community impact.
+    - After losing both her parents, Stephanie helped raise her three younger
+      siblings. That experience drives her to change the circumstances of
+      others. She brings the same persistence to running. She started at 14 and
+      has since completed 14 half marathons and 2 full marathons. For Stephanie,
+      to accomplish is to overcome.
   button:
     label: The People's Voice Article
     url: https://www.thepeoplesvoicearticle.com/
@@ -98,14 +121,14 @@ highlights:
         label: Nurtured Youth Community
         url: https://www.nurturedyouthcommunity.com/
 scholarships:
-  title: Scholarship recipient
-  intro: "Stephanie Slen is the recipient of eleven scholarships:"
+  title: Awards and Scholarships
+  intro: "Stephanie's awards include:"
   items:
+    - 2026 YWCA Young Woman of Distinction nomination
     - 2026 TELUS Student Bursary Award
-    - 2023 Simon Fraser University Uggla Family Full-Ride Scholarship (one of
-      ten recipients)
+    - 2023 SFU Uggla Family Full-Ride Scholarship (1 of 10 recipients)
     - SHINE Beedie Luminaries Scholarship
-    - Canucks Trevor Linden Community Spirit Scholarship (one of four recipients)
+    - Canucks Trevor Linden Community Spirit Award (1 of 4 recipients)
     - BC Superintendents Scholarship (Vancouver recipient)
     - SASAH Scholarship
     - Skills for Hope Foundation Scholarship
@@ -196,7 +219,46 @@ events:
 endorsements:
   title: Endorsements
   intro: "Click on the speech bubbles to read:"
+  note: Full letters of support are available on request.
   items:
+    - name: Jian Liao
+      role: Housing Outreach Worker, Downtown Eastside Women's Centre
+      headline: Giving back to the Downtown Eastside
+      quote: Today, she works as a Support Worker at Pathways to Education,
+        mentoring low-income youth in the Downtown Eastside, the same community
+        that supported her.
+      quote2: For the past three years, she has spent her free time helping
+        low-income students with scholarship matching, essay writing, interview
+        prep, and university applications.
+    - name: Eva Yueng
+      role: Former President, Strathcona Interact Club
+      headline: 500 toys, 5 years
+      quote: The program grew into a 5-year recurring partnership with Alexander
+        Holburn Beaudin + Lang LLP. Through it, we delivered more than 500 toys
+        to 6 community centres and 3 elementary school classrooms.
+      quote2: She created the 'Adopt a Plant Packages,' which saw more than 50
+        students sign up to take home a plant and care for it.
+    - name: Alexa Pitoulis
+      role: Executive Director, BC Family Doctors & Former Executive Director of
+        Fresh Roots Urban Farm Society
+      headline: From participant to mentor
+      quote: Amidst the global pandemic and a notably challenging year for many
+        youth, Stephanie stretched her leadership skills becoming an important
+        mentor for the cohort.
+      quote2: From working on the farms and at farmer markets across Metro
+        Vancouver, to helping to raise $20,000 at a fundraising gala, and
+        teaching at day camps, her commitment to supporting peers and
+        contributing to her community in diverse and outstanding ways was
+        demonstrated at every turn.
+    - name: Mike Wiskar
+      role: Former School Counsellor, Britannia Secondary
+      headline: Student council president
+      quote: As President of Student Council during the 2022-2023 school year,
+        Stephanie took on one of the most visible and demanding student
+        leadership roles in the school.
+      quote2: She was involved in initiatives that supported LGBTQ+
+        representation, encouraged greater Indigenous representation within
+        student leadership, raised funds for humanitarian and charitable causes.
     - name: Trevor Stokes
       role: Marathon Coach & Department Head – Alternative Programs, Britannia
         Secondary
@@ -206,15 +268,6 @@ endorsements:
         She is hard-wired to do this. She is not doing this to pad an already
         ridiculous resume. She operates selflessly, with a relentless desire to
         make this world better.
-    - name: Alexa Pitoulis
-      role: Executive Director, BC Family Doctors & Former Executive Director of Fresh
-        Roots Urban Farm
-      quote: Stephanie's tenacity, humility, commitment to justice and to her own
-        personal learning and development is truly inspirational. Her impact on
-        the lives of so many Fresh Roots youth participants cannot be
-        understated. Knowing Stephanie gives me hope for the future. I cannot
-        imagine a more deserving recipient for the Young Woman of Distinction
-        Award.
     - name: Cynthia Low
       role: Executive Director, Britannia Community Centre
       quote: The staff, board, and entire community of Britannia Community Services
